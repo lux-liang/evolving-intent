@@ -427,3 +427,74 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*log.txt
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Generated pipeline data and outputs (not published)
+intent_construction/intent_extraction/output/
+intent_construction/retrospective_expansion/*/output/
+final_dataset/
+intent_construction/intent_extraction/dataset_impl/*/data/
+
+# Backup files
+*.bak
+*.bak_old
+*_backup.json
+*.pre_fix_bak
+
+# BrowseComp-Plus dataset (cloned separately, see README)
+BrowseComp-Plus/
+
+# Generated evaluation results and runtime artifacts (not published)
+evaluation/experiments/
+evaluation/swe_workspace/
+evaluation/logs/

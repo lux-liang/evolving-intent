@@ -1,0 +1,38 @@
+# ============================================================================
+# Core dependencies (required for all domains)
+# ============================================================================
+tqdm>=4.65.0
+datasets>=2.14.0
+numpy>=1.24.0
+
+# LLM API (OpenAI / Azure OpenAI)
+openai>=1.0.0
+
+# Math answer verification (GSM8K / math domain)
+math-verify>=0.7.0
+
+# SQL parsing (BIRD-SQL domain)
+sqlglot>=25.0.0
+
+# YAML config parsing (SWE mini-agent scaffold)
+PyYAML>=6.0
+
+# BM25 retrieval (BrowseComp+ candidate filtering)
+rank_bm25>=0.2.2
+
+# ============================================================================
+# Optional, domain-specific dependencies (install only for the domain you run)
+# ============================================================================
+
+# SWE-bench Verified (code domain) — requires Docker; pulls per-instance images
+# on first use. Uncomment to install:
+#   swebench>=4.1.0
+#   mini-swe-agent     # imported as `minisweagent`; install from upstream
+#                      # (https://github.com/SWE-agent/mini-swe-agent)
+
+# BrowseComp+ (search domain) — agentic retrieval. Heavy; the embedder needs a
+# GPU. Also requires cloning texttron/BrowseComp-Plus into the repo root (NOT a
+# pip package — see evaluation/README.md). Uncomment to install the retriever deps:
+#   torch>=2.0.0
+#   transformers>=4.40.0
+#   faiss-cpu>=1.7.4   # or faiss-gpu for GPU search
