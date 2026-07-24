@@ -10,7 +10,7 @@ LLMs Get Lost in Evolving User Intent is a research framework and accompanying c
 
 LLMs Get Lost in Evolving User Intent was developed to study how well LLM-based collaborative agents track and act on user intent as it evolves over the course of a conversation. It converts any verifiable single-turn dataset into a multi-turn environment with evolving user intent, while preserving automatic verifiability against the original answer, by modeling three forms of conversational dynamics: argument reveal (incremental disclosure), argument revision (changing a previously stated value), and function switch (pivoting to a related task).
 
-A detailed discussion of LLMs Get Lost in Evolving User Intent, including how it was developed and tested, can be found in our paper at: https://arxiv.org/abs/XXXX.XXXXX
+A detailed discussion of LLMs Get Lost in Evolving User Intent, including how it was developed and tested, can be found in our paper at: https://arxiv.org/abs/2607.20734
 
 ## INTENDED USES
 
@@ -40,7 +40,7 @@ To begin using LLMs Get Lost in Evolving User Intent, clone the repository at ht
 
 LLMs Get Lost in Evolving User Intent was evaluated on its ability to convert verifiable single-turn benchmarks into dynamic multi-turn conversations with evolving user intent, and to measure LLM-agent performance under those dynamics, scored by each source dataset's native verifier.
 
-A detailed discussion of our evaluation methods and results can be found in our paper at: https://arxiv.org/abs/XXXX.XXXXX
+A detailed discussion of our evaluation methods and results can be found in our paper at: https://arxiv.org/abs/2607.20734
 
 ### EVALUATION METHODS
 
